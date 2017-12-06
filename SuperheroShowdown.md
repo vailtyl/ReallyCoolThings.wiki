@@ -5,7 +5,7 @@ SuperheroShowdown To Do List:
 
 **3) Create the maps on the screen**
 
-4) Make it so the character cannot go into the "ground"
+**4) Make it so the character cannot go into the "ground"**
 
 **5) Make the game multi-threaded, so two characters can move around the screen at the same time**
 
