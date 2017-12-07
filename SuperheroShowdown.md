@@ -11,16 +11,20 @@ SuperheroShowdown To Do List:
 
 **6) Apply the gravity, so the game movement is all**
 
-7) Make it so the characters can attack each other and deal damage
+**7) Make it so the characters can attack each other and deal damage**
 
-8) Set up the screen with the statistics
+**8) Set up the screen with the statistics**
 
 9a) Make the character selection screen and make it so the user selects which character they want
 
 9b) Create the stage selection screen so the user selects the stage they want to play on
 
-10) Create the AI
+9c) Create the main menu and help menu
 
-11) Add in the game type screen, so the user can select whether they want to do single or two player
+10) Create the Game Over Screen with stats from match and option to return to main menu
 
-12) Add in any final details
+11) Create the AI
+
+12) Add in the game type screen, so the user can select whether they want to do single or two player
+
+13) Add in any final details
