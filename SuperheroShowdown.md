@@ -9,7 +9,7 @@ SuperheroShowdown To Do List:
 
 **5) Make the game multi-threaded, so two characters can move around the screen at the same time**
 
-6) Apply the gravity, so the game movement is all
+**6) Apply the gravity, so the game movement is all**
 
 7) Make it so the characters can attack each other and deal damage
 
