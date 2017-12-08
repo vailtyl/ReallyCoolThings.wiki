@@ -15,7 +15,7 @@ SuperheroShowdown To Do List:
 
 **8) Set up the screen with the statistics**
 
-9a) Make the character selection screen and make it so the user selects which character they want
+**9a) Make the character selection screen and make it so the user selects which character they want**
 
 9b) Create the stage selection screen so the user selects the stage they want to play on
 
