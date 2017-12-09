@@ -21,7 +21,7 @@ SuperheroShowdown To Do List:
 
 9c) Create the main menu and help menu
 
-10) Create the Game Over Screen with stats from match and option to return to main menu
+**10) Create the Game Over Screen with stats from match and option to return to main menu**
 
 11) Create the AI
 
