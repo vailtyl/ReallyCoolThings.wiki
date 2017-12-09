@@ -19,7 +19,7 @@ SuperheroShowdown To Do List:
 
 9b) Create the stage selection screen so the user selects the stage they want to play on
 
-9c) Create the main menu and help menu
+**9c) Create the main menu and help menu**
 
 **10) Create the Game Over Screen with stats from match and option to return to main menu**
 
