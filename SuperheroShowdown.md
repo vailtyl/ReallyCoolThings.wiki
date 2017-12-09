@@ -17,7 +17,7 @@ SuperheroShowdown To Do List:
 
 **9a) Make the character selection screen and make it so the user selects which character they want**
 
-9b) Create the stage selection screen so the user selects the stage they want to play on
+**9b) Create the stage selection screen so the user selects the stage they want to play on**
 
 **9c) Create the main menu and help menu**
 
