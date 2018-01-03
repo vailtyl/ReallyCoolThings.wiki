@@ -25,6 +25,6 @@ SuperheroShowdown To Do List:
 
 11) Create the AI
 
-12) Add in the game type screen, so the user can select whether they want to do single or two player
+**12) Make it so the user can select what the want each character to be**
 
 13) Add in any final details
